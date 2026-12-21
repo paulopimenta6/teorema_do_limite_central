@@ -2,9 +2,9 @@
 
 Por que a média de três sorteios pode ser 2 com probabilidade de 7/27, se cada ficha da urna tem probabilidade de 1/3? Este tutorial de **Paulo Pimenta** começa com uma contagem de 27 sequências e chega à aproximação normal por meio de simulações em R.
 
-**[Baixar o tutorial em HTML](https://github.com/paulopimenta6/teorema_do_limite_central/raw/refs/heads/main/teorema_do_limite_central.html)** · [Ler o código Quarto](teorema_do_limite_central.qmd)
+**[Ler o tutorial em Markdown](teorema_do_limite_central.md)** · [Baixar o HTML](https://github.com/paulopimenta6/teorema_do_limite_central/raw/refs/heads/main/teorema_do_limite_central.html) · [Ler o código Quarto](teorema_do_limite_central.qmd)
 
-Salve o arquivo `.html` e abra-o em um navegador atualizado. Os gráficos, as fórmulas e o código estão incorporados ao arquivo. Você pode ler o tutorial offline, sem instalar o R.
+Leia a versão em Markdown diretamente no GitHub. Para usá-la no computador, mantenha a pasta `figures/` ao lado do arquivo `.md`. Para ler offline em um único arquivo, salve o HTML e abra-o em um navegador atualizado. Nenhuma das versões exige a instalação do R para leitura.
 
 ## O experimento
 
@@ -30,10 +30,12 @@ No terminal, clone o repositório e execute os comandos na raiz do projeto.
 git clone https://github.com/paulopimenta6/teorema_do_limite_central.git
 cd teorema_do_limite_central
 Rscript --vanilla tests/verificar.R
-quarto render teorema_do_limite_central.qmd --to html
+quarto render teorema_do_limite_central.qmd --to all
 ```
 
-Também é possível abrir o arquivo `.qmd` no RStudio ou no Positron e usar **Render**. A renderização atualiza o HTML e a figura deste README. Edite o [documento Quarto](teorema_do_limite_central.qmd) para mudar o texto ou os cálculos e o [arquivo CSS](estilo.css) para ajustar a apresentação.
+O comando `--to all` gera o HTML, o Markdown e as figuras. Para atualizar só o Markdown, use `quarto render teorema_do_limite_central.qmd --to gfm`. Também é possível abrir o arquivo `.qmd` no RStudio ou no Positron e usar **Render**.
+
+Edite o [documento Quarto](teorema_do_limite_central.qmd) para mudar o texto ou os cálculos das duas versões. O [arquivo CSS](estilo.css) controla a apresentação do HTML.
 
 ## Verificações
 

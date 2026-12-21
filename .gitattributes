@@ -1,3 +1,3 @@
 # O HTML contém scripts, estilos e figuras incorporados pelo Quarto.
 teorema_do_limite_central.html -diff linguist-generated=true
-figures/medias.png linguist-generated=true
+figures/*.png linguist-generated=true

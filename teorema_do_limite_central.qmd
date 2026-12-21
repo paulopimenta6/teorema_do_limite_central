@@ -9,6 +9,7 @@ format:
     toc: true
     toc-title: "Neste tutorial"
     toc-depth: 2
+    format-links: false
     embed-resources: true
     html-math-method: mathml
     code-fold: false
@@ -17,6 +18,17 @@ format:
     fig-height: 5
     fig-align: center
     css: estilo.css
+  gfm:
+    wrap: none
+    shift-heading-level-by: 1
+    toc: true
+    toc-depth: 2
+    fig-width: 8
+    fig-height: 5
+    fig-dpi: 160
+    knitr:
+      opts_chunk:
+        fig.path: figures/
 ---
 
 Imagine uma urna com três fichas numeradas **1**, **2** e **3**. Sorteie uma ficha, anote o número e devolva a ficha à urna. Repita até ter três números e calcule a média.
@@ -244,9 +256,16 @@ O centro permanece perto de 2. Ao passar de 3 para 100 sorteios, o erro-padrão 
 
 ## Duas maneiras de ler o experimento
 
-Alterne entre as abas para comparar os mesmos sorteios na escala original e na escala padronizada.
+```{r}
+#| label: navegacao
+#| include: false
+#| purl: false
+mostrar_abas <- knitr::pandoc_to(c("html", "html5"))
+```
 
-::: {.panel-tabset}
+`r if (mostrar_abas) "Alterne entre as abas para comparar" else "Compare"` os mesmos sorteios na escala original e na escala padronizada.
+
+`r if (mostrar_abas) "::: {.panel-tabset}"`
 
 ### Médias
 
@@ -309,7 +328,7 @@ ggplot(resultados, aes(x = z)) +
 
 Leia os gráficos em $z=0$. A normal padrão acumula exatamente 50% até esse ponto. Com três sorteios, a probabilidade exata de obter média menor ou igual a 2 é $17/27$, pois há dez sequências com soma inferior a 6 e sete com soma igual a 6. A massa concentrada em 2 explica o salto no centro.
 
-:::
+`r if (mostrar_abas) ":::"`
 
 ```{r}
 #| label: previa
