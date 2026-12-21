@@ -111,7 +111,7 @@ Padronizar significa medir a distância da média amostral até $\mu$ em unidade
 A seta indica que, para cada limite fixo $z$, a probabilidade $P(Z_n\leq z)$ tende à probabilidade correspondente na normal padrão. Na escala original, para $n$ suficientemente grande, usamos a aproximação
 
 $$
-\bar X_n \;\overset{\text{aprox.}}{\sim}\;
+\bar X_n \overset{\text{aprox.}}{\sim}
 \mathcal{N}\left(\mu,\frac{\sigma^2}{n}\right),
 $$
 

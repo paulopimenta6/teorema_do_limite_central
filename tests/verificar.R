@@ -1,11 +1,13 @@
 # Execute na raiz do projeto com Rscript --vanilla tests/verificar.R
 options(warn = 2)
 
-# O GitHub exibe a fórmula inteira como código se ela usar \operatorname.
+# No GitHub, \operatorname impede a renderização e \; vira pontuação visível.
 for (arquivo in c("teorema_do_limite_central.qmd", "teorema_do_limite_central.md")) {
   linhas <- readLines(arquivo, encoding = "UTF-8")
-  if (any(grepl("\\operatorname", linhas, fixed = TRUE))) {
-    stop(arquivo, " contém \\operatorname. Use \\mathrm para os nomes dos operadores.")
+  for (comando in c("\\operatorname", "\\;")) {
+    if (any(grepl(comando, linhas, fixed = TRUE))) {
+      stop(arquivo, " contém um comando incompatível com a exibição no GitHub: ", comando)
+    }
   }
 }
 
