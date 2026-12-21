@@ -1,0 +1,18 @@
+# Sessão local e credenciais
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.env
+.env.*
+.aws/
+.agents/
+.codex/
+
+# Arquivos temporários do Quarto e do R
+.quarto/
+*_files/
+*_cache/
+*.knit.md
+Rplots.pdf

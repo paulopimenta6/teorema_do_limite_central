@@ -1,0 +1,73 @@
+:root {
+  --tinta: #16334b;
+  --destaque: #096f74;
+}
+
+body {
+  line-height: 1.65;
+  color: #223747;
+}
+
+#title-block-header {
+  border-top: 5px solid var(--destaque);
+  padding-top: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+#title-block-header .title,
+main h1, main h2 {
+  color: var(--tinta);
+  font-weight: 650;
+  text-wrap: balance;
+}
+
+#title-block-header .subtitle {
+  color: var(--destaque);
+  font-weight: 400;
+}
+
+main section.level1 {
+  margin-top: 2.6rem;
+}
+
+main h1:not(.title) {
+  font-size: 1.75rem;
+}
+
+main h2 {
+  font-size: 1.35rem;
+}
+
+main .nav-tabs .nav-link,
+main summary {
+  color: var(--destaque);
+  font-weight: 600;
+}
+
+main .nav-tabs .nav-link.active {
+  border-top: 3px solid var(--destaque);
+  color: var(--tinta);
+}
+
+main .table thead {
+  color: var(--tinta);
+  background-color: #eef6f6;
+}
+
+main figure figcaption {
+  color: #496073;
+}
+
+@media (max-width: 540px) {
+  main .table {
+    font-size: 0.87rem;
+  }
+
+  main .tab-content {
+    padding-inline: 0.5rem;
+  }
+
+  main .nav-tabs .nav-link {
+    padding-inline: 0.5rem;
+  }
+}
