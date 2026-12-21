@@ -1,5 +1,14 @@
 # Execute na raiz do projeto com Rscript --vanilla tests/verificar.R
 options(warn = 2)
+
+# O GitHub exibe a fórmula inteira como código se ela usar \operatorname.
+for (arquivo in c("teorema_do_limite_central.qmd", "teorema_do_limite_central.md")) {
+  linhas <- readLines(arquivo, encoding = "UTF-8")
+  if (any(grepl("\\operatorname", linhas, fixed = TRUE))) {
+    stop(arquivo, " contém \\operatorname. Use \\mathrm para os nomes dos operadores.")
+  }
+}
+
 codigo <- tempfile(fileext = ".R")
 invisible(knitr::purl(
   "teorema_do_limite_central.qmd", output = codigo,

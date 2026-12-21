@@ -80,13 +80,13 @@ Pela linearidade da esperança e pela independência dos sorteios, as seguintes 
 $$
 E(\bar X_n)=\mu,
 \qquad
-\operatorname{Var}(\bar X_n)=\frac{\sigma^2}{n}.
+\mathrm{Var}(\bar X_n)=\frac{\sigma^2}{n}.
 $$
 
 O desvio-padrão de $\bar X_n$ é o **erro-padrão da média**. Ele é a raiz quadrada da variância acima.
 
 $$
-\operatorname{EP}(\bar X_n)=\frac{\sigma}{\sqrt n}.
+\mathrm{EP}(\bar X_n)=\frac{\sigma}{\sqrt n}.
 $$
 
 Na urna, $\mu=(1+2+3)/3=2$. Para calcular a variância populacional, ponderamos cada desvio quadrático pela probabilidade da ficha correspondente.
